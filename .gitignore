@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# PyInstaller сборки
+build/
+dist/
+*.spec
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Модель Vosk
+model/
+
+# Исполняемые файлы
+*.exe
+VoiceFlow*
+
+# PyCharm
+.idea/
+
+# Твои файлы
+notes.txt
+notes.json
+VoiceFlow.jpg
